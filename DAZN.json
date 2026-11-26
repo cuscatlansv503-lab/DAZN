@@ -1,12 +1,12 @@
 [
   { "id": 42771, "nombre": "M LA LIGA", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=504" },
   
-  { "id": 1, "nombre": "M LIGA DE CAMPEONES", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=504" },
-  { "id": 2, "nombre": "M LIGA DE CAMPEONES 2", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=506" },
-  { "id": 3, "nombre": "M LIGA DE CAMPEONES 3", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=507" },
-  { "id": 4, "nombre": "M LIGA DE CAMPEONES 4", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=508" },
-  { "id": 5, "nombre": "M LIGA DE CAMPEONES 5", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=509" },
-  { "id": 6, "nombre": "M LIGA DE CAMPEONES 6", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=510" },
-  { "id": 7, "nombre": "M LIGA DE CAMPEONES 7", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=504" },
-  { "id": 8, "nombre": "M LIGA DE CAMPEONES 8", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=511" }
+  { "id": 1, "nombre": "DAZN 4", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=504" },
+  { "id": 2, "nombre": "DAZN 1", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=506" },
+  { "id": 3, "nombre": "DAZN 2", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=507" },
+  { "id": 4, "nombre": "M LA LIGA ", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=508" },
+  { "id": 5, "nombre": "M LIGA DE CAMPEONES", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=509" },
+  { "id": 6, "nombre": "M LIGA DE CAMPEONES ", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=510" },
+  { "id": 7, "nombre": "M LIGA DE CAMPEONES ", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=504" },
+  { "id": 8, "nombre": "M LIGA DE CAMPEONES ", "logo": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=511" }
 ]
